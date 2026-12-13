@@ -71,5 +71,6 @@ Monitored Linux and Windows Server environments, checked network connectivity an
 
 ## Education
 
+- **Nanyang Technological University (NTU)** · CST master’s programme · **Admitted**, expected entry in 2027.
 - **Beijing Normal–Hong Kong Baptist University** · BSc (Hons) in Computer Science and Technology, expected 2027. Degree to be awarded by Hong Kong Baptist University.
 - **Peking University Summer School** · Large Language Models, 2026. Implemented a character-level language model in PyTorch and investigated attention-head specialization.
